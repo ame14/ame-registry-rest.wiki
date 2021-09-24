@@ -1,6 +1,27 @@
-This is a markdown plugin that converts annotations into complex HTML objects. There are 3 types of users. The writer, the reader and the extension developer.
+# What?
+A markdown processor that lets you add extensions to your documents without losing the syntactical simplicity and version control capabilities. It also allows developers to register new extensions they've written. 
+
+# Why?
+Markdown is extremely popular and is used for documentation, note-taking, and [content management](https://content.nuxtjs.org/writing#markdown) :thinking:. It is also super simple, making it easy to learn and manage. However, Markdown is very limited when it comes to adding more sophisticated objects such as graphs and tables. People have tried to tackle this problem with generators. For example, [Table Generator](https://www.tablesgenerator.com/markdown_tables) is tool that gives you a UI to enter your data and converts into a markdown object. Other solutions such as PlantUML let you add graphs but require developers to learn a new syntax that takes away from Markdowns simplicity. 
+```
+sequenceDiagram
+    participant Alice
+    participant Bob
+    Alice->>John: Hello John, how are you?
+    loop Healthcheck
+        John->>John: Fight against hypochondria
+    end
+    Note right of John: Rational thoughts <br/>prevail!
+    John-->>Alice: Great!
+    John->>Bob: How about you?
+    Bob-->>John: Jolly good!
+```
+## People want to do interesting things with their markdown documents
+[This document](https://github.com/matiassingers/awesome-readmev) has a list of markdown documents where the writers tried to make their documents more descriptive and interesting. 
 
 ## Stories
+There are 3 types of users. The writer, the reader and the extension developer.
+
 **Browse extensions**
 - As a writer
 - I would like to be able to browse extensions
