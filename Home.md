@@ -1,8 +1,9 @@
-# What?
+## What?
 A markdown processor that lets you add extensions to your documents without losing the syntactical simplicity and version control capabilities. It also allows developers to register new extensions they've written. 
 
-# Why?
-Markdown is extremely popular and is used for documentation, note-taking, and [content management](https://content.nuxtjs.org/writing#markdown) :thinking:. It is also super simple, making it easy to learn and manage. However, Markdown is very limited when it comes to adding more sophisticated objects such as graphs and tables. People have tried to tackle this problem with generators. For example, [Table Generator](https://www.tablesgenerator.com/markdown_tables) is tool that gives you a UI to enter your data and converts into a markdown object. Other solutions such as PlantUML let you add graphs but require developers to learn a new syntax that takes away from Markdowns simplicity. 
+## Why?
+Markdown is extremely popular and is used for documentation, note-taking, and [content management](https://content.nuxtjs.org/writing#markdown) :thinking:. It is also super simple, making it easy to learn and manage. However, Markdown is very limited when it comes to adding more sophisticated objects such as graphs and tables. People have tried to tackle this problem with generators. For example, [Table Generator](https://www.tablesgenerator.com/markdown_tables) is a tool that gives you a UI to enter your data and convert it into a markdown object. Other solutions such as PlantUML let you add graphs but require developers to learn a new syntax that takes away from Markdowns simplicity. Here is an example of the syntax required for a simple sequence diagram: 
+
 ```
 sequenceDiagram
     participant Alice
@@ -16,11 +17,38 @@ sequenceDiagram
     John->>Bob: How about you?
     Bob-->>John: Jolly good!
 ```
-## People want to do interesting things with their markdown documents
-[This document](https://github.com/matiassingers/awesome-readmev) has a list of markdown documents where the writers tried to make their documents more descriptive and interesting. 
+### People want to do interesting things with their markdown documents
+[This document](https://github.com/matiassingers/awesome-readme) has a list of markdown documents where the writers tried to make their documents more descriptive and interesting. However, they cannot go beyond screenshots, gifs, and links to their objects. When presented as screenshots, objects such as graphs become hard to read and interactivity is thrown out the window.  Surprisingly, these small steps towards a more sophisticated document have had dramatic effects on the document's readability. For example, [awesome-readme](https://github.com/dec0dOS/amazing-github-template/blob/main/README.md) has a simple header which in the document required HTML tags and imports. See below
+
+```HTML
+<h1 align="center">
+  <a href="https://github.com/dec0dOS/amazing-github-template">
+    <img src="{{cookiecutter.repo_slug}}/docs/images/logo.svg" alt="Logo" width="125" height="125">
+  </a>
+</h1>
+
+<div align="center">
+  Amazing GitHub Template - Sane defaults for your next project!
+  <br />
+  <br />
+  <a href="https://github.com/dec0dOS/amazing-github-template/issues/new?assignees=&labels=bug&template=01_BUG_REPORT.md&title=bug%3A+">Report a Bug</a>
+  ·
+  <a href="https://github.com/dec0dOS/amazing-github-template/issues/new?assignees=&labels=enhancement&template=02_FEATURE_REQUEST.md&title=feat%3A+">Request a Feature</a>
+  .
+  <a href="https://github.com/dec0dOS/amazing-github-template/discussions">Ask a Question</a>
+</div>
+
+<div align="center">
+<br />
+```
+
+### AME approach
+Advanced markdown extensions will give users the ability to add any object available without taking away from Markdown's simplicity. They will not need to add HTML syntax or screenshots to show a graph. Also, users will not need to learn new syntax. Instead, they will be presented with a graphical UI to create their objects and then simply insert the annotation wherever they want that object. 
+
+Find extension ---> Create it using GUI ---> add generated annotation to document
 
 ## Stories
-There are 3 types of users. The writer, the reader and the extension developer.
+There are 3 types of users. The writer, the reader, and the extension developer.
 
 **Browse extensions**
 - As a writer
