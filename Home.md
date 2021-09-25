@@ -1,3 +1,4 @@
+
 ## What?
 A markdown processor that lets you add extensions to your documents without losing the syntactical simplicity and version control capabilities. It also allows developers to register new extensions they've written. 
 
@@ -41,6 +42,8 @@ sequenceDiagram
 <div align="center">
 <br />
 ```
+### [Hall of fame](https://github.com/sourcerer-io/hall-of-fame#readme)
+Hall of fame is a great example of the kind of extensions that AME will enable. It is an image tag that is updated every hour with info about contributors and their level of contribution. Currently, the resulting object is just an image with a list of profile pictures. AME would take extensions such as this to the next level. For example, a user would be able to hover over one of the profile pictures to view the contributor's username, recent contributions...
 
 ### AME approach
 Advanced markdown extensions will give users the ability to add any object available without taking away from Markdown's simplicity. They will not need to add HTML syntax or screenshots to show a graph. Also, users will not need to learn new syntax. Instead, they will be presented with a graphical UI to create their objects and then simply insert the annotation wherever they want that object. 
@@ -70,7 +73,7 @@ There are 3 types of users. The writer, the reader, and the extension developer.
 - I want to add my extension API details
 - So the preprocessor can call the interpreter when it finds a document that uses my extension
 ---
-**Preview mer document**
+**Preview MER document**
 - As a writer
 - I would like to preview my document
 - Before I can publish it
