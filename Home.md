@@ -3,7 +3,9 @@
 A markdown processor that lets you add extensions to your documents without losing the syntactical simplicity and version control capabilities. It also allows developers to register new extensions they've written. 
 
 ## Why?
-Markdown is extremely popular and is used for documentation, note-taking, and [content management](https://content.nuxtjs.org/writing#markdown) :thinking:. It is also super simple, making it easy to learn and manage. However, Markdown is very limited when it comes to adding more sophisticated objects such as graphs and tables. People have tried to tackle this problem with generators. For example, [Table Generator](https://www.tablesgenerator.com/markdown_tables) is a tool that gives you a UI to enter your data and convert it into a markdown object. Other solutions such as PlantUML let you add graphs but require developers to learn a new syntax that takes away from Markdowns simplicity. Here is an example of the syntax required for a simple sequence diagram: 
+
+### Extreme limitation
+Markdown is very popular and is used for documentation, note-taking, and [content management](https://content.nuxtjs.org/writing#markdown) :thinking:. It is also super simple, making it easy to learn and manage. However, Markdown is very limited when it comes to adding more sophisticated objects such as graphs and tables. People have tried to tackle this problem with generators. For example, [Table Generator](https://www.tablesgenerator.com/markdown_tables) is a tool that gives you a UI to enter your data and then converts it into a Markdown object. Other solutions such as PlantUML let you add graphs but require developers to learn a new syntax that takes away from Markdowns simplicity. Here is an example of the syntax required for a simple sequence diagram: 
 
 ```
 sequenceDiagram
@@ -42,8 +44,8 @@ sequenceDiagram
 <div align="center">
 <br />
 ```
-### [Hall of fame](https://github.com/sourcerer-io/hall-of-fame#readme)
-Hall of fame is a great example of the kind of extensions that AME will enable. It is an image tag that is updated every hour with info about contributors and their level of contribution. Currently, the resulting object is just an image with a list of profile pictures. AME would take extensions such as this to the next level. For example, a user would be able to hover over one of the profile pictures to view the contributor's username, recent contributions...
+### Current extensions are limited
+[Hall of fame](https://github.com/sourcerer-io/hall-of-fame#readme) is a great example of the kind of extensions that AME will enable. It is an image tag that is updated every hour with info about contributors and their level of contribution. Currently, the resulting object is just an image with a list of profile pictures. AME would take extensions such as this to the next level. For example, a user would be able to hover over one of the profile pictures to view the contributor's username, recent contributions...
 
 ### AME approach
 Advanced markdown extensions will give users the ability to add any object available without taking away from Markdown's simplicity. They will not need to add HTML syntax or screenshots to show a graph. Also, users will not need to learn new syntax. Instead, they will be presented with a graphical UI to create their objects and then simply insert the annotation wherever they want that object. 
