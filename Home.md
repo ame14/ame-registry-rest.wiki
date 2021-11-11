@@ -1,6 +1,6 @@
 
 ## What?
-A markdown processor that lets you add sophisticated  extensions to your documents without losing the syntactical simplicity and version control capabilities. It also allows developers to register new extensions they've written. 
+A markdown extension registry that lets you add sophisticated objects to your documents without losing the syntactical simplicity and version control capabilities. It also allows developers to register new extensions they've written. 
 
 ## Why?
 
